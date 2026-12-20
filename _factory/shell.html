@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__</title>
+<style>
+  @font-face {
+    font-family: 'InterLocal';
+    src: url('Inter.ttf') format('truetype');
+    font-weight: 100 900;
+    font-style: normal;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: __BODYBG__; }
+  #viewport { position: fixed; inset: 0; overflow: hidden; }
+  #stage { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+</style>
+</head>
+<body>
+<div id="viewport">
+  <canvas id="stage" width="2560" height="1440" aria-label="__LABEL__"></canvas>
+</div>
+<script>
+window.addEventListener('error', (e) => { document.title = 'RUNTIME ERROR: ' + e.message + ' @ line ' + e.lineno; });
+/*__SCRIPT__*/
+</script>
+</body>
+</html>

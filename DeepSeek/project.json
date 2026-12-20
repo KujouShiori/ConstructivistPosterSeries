@@ -1,0 +1,157 @@
+{
+	"contentrating": "Everyone",
+	"description": "【纯代码实时渲染】DeepSeek 深蓝鲸歌 · 构成主义动态海报壁纸 (2K 60fps)\n原生 HTML5 Canvas 2D 渲染，人物立绘为静态 PNG（两位人物可在壁纸属性中切换，按参考画风本地生成）。\n\n✦ 核心特性：\n• 多屏零裁切自适应：完美兼容 16:9 / 16:10 / 21:9 屏幕\n• 45° 昼夜扫屏切换：支持「随真实时间自动（07:00 昼态 / 19:00 夜态）」「15s 自动循环」「常驻昼/夜」\n• 全背景系统音频响应：48 齿声呐星盘 + 低频同心冲击波 + 45° 箭头带 + 12 段律动频谱\n• 深海主题：声呐鲸影、悬浮声呐珠、气泡粒子\n• 人物立绘切换：立姿祈愿 / 坐姿托珠\n• 暗态 45° 棱镜反色快门 & 极克制鼠标点击几何涟漪 & 3D 鼠标视差\n\n✦ 设计：鲸蓝 / 冰纸白，几何构成主义字体 DEEPSEEK。",
+	"file": "index.html",
+	"general": {
+		"properties": {
+			"anim_speed": {
+				"editable": true,
+				"index": 7,
+				"max": 2,
+				"min": 0.25,
+				"order": 107,
+				"precision": 2,
+				"step": 0.05,
+				"text": "动画播放倍率",
+				"type": "slider",
+				"value": 1
+			},
+			"audio_reactive": {
+				"index": 2,
+				"order": 102,
+				"text": "系统音乐音频响应",
+				"type": "bool",
+				"value": true
+			},
+			"audio_sensitivity": {
+				"condition": "audio_reactive.value == true",
+				"editable": true,
+				"index": 3,
+				"max": 2.5,
+				"min": 0.2,
+				"order": 103,
+				"precision": 1,
+				"step": 0.1,
+				"text": "音频律动灵敏度",
+				"type": "slider",
+				"value": 1
+			},
+			"click_ripple": {
+				"index": 5,
+				"order": 105,
+				"text": "鼠标点击几何涟漪",
+				"type": "bool",
+				"value": true
+			},
+			"hud_readout": {
+				"index": 1,
+				"options": [
+					{
+						"label": "极简实时时钟 (HH:MM:SS // DATE)",
+						"value": "clock"
+					},
+					{
+						"label": "时钟 + 相位双行",
+						"value": "both"
+					},
+					{
+						"label": "海报相位读数 (PHASE 0.XX)",
+						"value": "phase"
+					}
+				],
+				"order": 101,
+				"text": "左上角信息显示",
+				"type": "combo",
+				"value": "clock"
+			},
+			"inverse_shutter": {
+				"index": 4,
+				"order": 104,
+				"text": "暗态 45° 棱镜反色快门",
+				"type": "bool",
+				"value": true
+			},
+			"max_fps": {
+				"editable": true,
+				"index": 8,
+				"max": 180,
+				"min": 15,
+				"order": 108,
+				"step": 5,
+				"text": "最大帧率上限 (FPS)",
+				"type": "slider",
+				"value": 60
+			},
+			"parallax_strength": {
+				"index": 6,
+				"max": 150,
+				"min": 0,
+				"order": 106,
+				"step": 10,
+				"text": "鼠标视差强度 (%)",
+				"type": "slider",
+				"value": 100
+			},
+			"schemecolor": {
+				"order": 0,
+				"text": "ui_browse_properties_scheme_color",
+				"type": "color",
+				"value": "0.30196078431372547 0.4196078431372549 0.996078431372549"
+			},
+			"theme_mode": {
+				"index": 0,
+				"options": [
+					{
+						"label": "随真实时间自动 (07:00昼 / 19:00夜)",
+						"value": "realtime"
+					},
+					{
+						"label": "自动 15s 昼夜扫屏切换",
+						"value": "auto"
+					},
+					{
+						"label": "常驻 · 玉纸昼态 (浅色)",
+						"value": "light"
+					},
+					{
+						"label": "常驻 · 星夜暗态 (护眼深色)",
+						"value": "dark"
+					}
+				],
+				"order": 100,
+				"text": "昼夜主题模式",
+				"type": "combo",
+				"value": "auto"
+			},
+			"character_variant": {
+				"index": 9,
+				"options": [
+					{
+						"label": "人物 01 · 立姿祈愿",
+						"value": "0"
+					},
+					{
+						"label": "人物 02 · 坐姿托珠",
+						"value": "1"
+					}
+				],
+				"order": 109,
+				"text": "人物立绘切换",
+				"type": "combo",
+				"value": "0"
+			}
+		},
+		"supportsaudioprocessing": true
+	},
+	"preview": "preview.jpg",
+	"ratingsex": "none",
+	"ratingviolence": "none",
+	"tags": [
+		"Anime",
+		"Technology"
+	],
+	"title": "DEEPSEEK // ABYSSAL WHALE — Constructivist Dynamic Poster (2K 60fps)",
+	"type": "Web",
+	"version": 1,
+	"visibility": "public"
+}
